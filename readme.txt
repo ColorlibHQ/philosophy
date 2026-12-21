@@ -69,6 +69,8 @@ exists. All of your settings were kept.
 
 == Changelog ==
 
+= 1.3.2 =
+* Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
 
 = 1.3.1 =
 * Update requests no longer name the site. WordPress's default User-Agent carries the site address; the update check and core's package download to updates.colorlib.com now send only the theme and WordPress versions, so the one-way site identifier is the only thing that tells installs apart.

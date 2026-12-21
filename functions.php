@@ -114,3 +114,5 @@ require_once PHILOSOPHY_DIR_PATH_INC . 'philosophy-updates.php';
  * Instantiate the theme.
  */
 $GLOBALS['philosophy'] = new Philosophy();
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
